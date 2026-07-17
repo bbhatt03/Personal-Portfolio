@@ -76,11 +76,10 @@ export default function Contact() {
         <div className="contact-links">
           <MagneticLink href={profile.github} className="contact-link">GitHub</MagneticLink>
           <MagneticLink href={profile.linkedin} className="contact-link">LinkedIn</MagneticLink>
-          <MagneticLink href={`tel:${profile.phone.replace(/[^\d]/g, '')}`} className="contact-link">{profile.phone}</MagneticLink>
         </div>
         <footer className="footer">
           <span>© {new Date().getFullYear()} Bhrugu Bhatt</span>
-          <span className="footer-mid">Ashburn, VA — U.S. Citizen</span>
+          <span className="footer-mid">Please reach out</span>
           <span>Crafted with GSAP + React</span>
         </footer>
       </div>

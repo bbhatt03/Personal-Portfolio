@@ -208,7 +208,7 @@ export default function Hero({ ready }) {
       <canvas className="hero-canvas" ref={canvasRef} />
       <div className="hero-content">
         <p className="hero-eyebrow">
-          <span className="eyebrow-dot" /> Ashburn, VA — open to 2026 opportunities
+          <span className="eyebrow-dot" /> Please reach out
         </p>
         <h1 className="hero-name" aria-label={profile.name}>
           {renderName('BHRUGU')}
